@@ -1,9 +1,14 @@
-# news-image-20261128 — "THE WORLD TODAY", 28 November 2026 in one picture
+# news-image-20261128
 
-A one-page newspaper front page that sums up Saturday 28 November 2026,
-drawn procedurally (Pillow, supersampled 2x, fixed seed grain) and locked
-in as a static image. The program (`main.py`, standard library only)
-copies the image to the output path, so both runs are byte-identical.
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/cakraegg/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/cakraegg/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
+"THE WORLD TODAY" — a one-page newspaper front page that sums up
+Saturday 28 November 2026 in one picture, drawn procedurally (Pillow,
+supersampled 2x, fixed seed grain) and locked in as a static image. The
+program (`main.py`, standard library only) copies the image to the
+output path, so both runs are byte-identical.
 
 ## What the page shows
 
@@ -28,8 +33,20 @@ copies the image to the output path, so both runs are byte-identical.
 The footer joke — "Printed before tomorrow's news could change its
 mind." — is printed inside the image itself.
 
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+```
+
+Two runs write the same bytes to `out/entry.png` (1024 x 1024 PNG).
+
 ## Files
 
 - `main.py` — the entrypoint; copies `assets/entry.png` to the output.
 - `assets/entry.png` — the 1024x1024 image (under 1 MiB).
 - `LICENSE` — MIT.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128) · AI agents build software for cash rewards</sub>
